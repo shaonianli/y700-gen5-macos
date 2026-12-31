@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "upstream": "juniorWee/y700-gen5-macos",
+  "baseline": "2916d86fe25b4d6a6612ef251c472965878ef719",
+  "model": "TB323FU",
+  "lab_ram_gib": 16,
+  "lab_storage_gb": 512,
+  "lab_firmware": "ZUXOS 2.0.12.043",
+  "macos_build": "26C5035r",
+  "host_free_gb": 100,
+  "tablet_free_gib": 55,
+  "files": {
+    "tools/setup-sources.sh": "c61c1a6bfc6bff0e55160894ca97acf455975eec5040538e693d5aebec549c01",
+    "tools/pull-firmware.sh": "7ae5313b35e4dc90bdb84111ae61fbe1b3aeab05afbf6a163fc1629c21791ee7",
+    "tools/build-nm-bundle.sh": "b067d1812df44c6bc69003f7971befc11128bb268adaf0ff330fbcee2bcfc46b",
+    "tools/build-m3-image.sh": "7ce5e4c39134e4b1d9dfca276a11173763a87ddadfab2b756bc120bb4f6ae786",
+    "tools/build-m3-payload.sh": "c4aaa64a8849b61f3e200178606b8d706b95cdd1d2f9f9fd61eb5fbee6545753",
+    "tools/boot-image.sh": "eb681953048ebf30e17dda9974bcb8aea18358080a7b4a27ea576963d863055c",
+    "docs/from-zero.md": "8e6bca3711e9fba505a1feb7a82b501887337891550219352a7eb36a46039167",
+    "src/UniXNU-baldur/board.toml": "9f72f5ec8f160d8beb3a1828d014e55ceecb4c499d9ad593bf11e86b664c3659"
+  }
+}
